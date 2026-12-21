@@ -1,2 +1,2 @@
-name = input("What is your name?")
-print(f"Hello {name}, wlecome to Data Science!")
+name = input("What is your name? ")
+print(f"Hi {name}, welcome to Data Science!")
