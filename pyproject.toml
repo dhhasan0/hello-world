@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hello-world-dhhasan0"
+version = "0.1.0"
+authors = [{name="dhhasan0", email="369000293+dhhasan0@users.noreply.github.com"}]
+description = "A tiny greeting package"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
