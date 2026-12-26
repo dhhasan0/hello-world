@@ -17,3 +17,13 @@ counts, and metadata in a JSON format so even small
 changes can affect multiple lines which increases 
 the chance of merge conflicts.
 
+## Lab Session 2 - Check Yourself Questions
+
+### 1. What would go wrong if you ran `pip freeze` without activating the environment first?
+It would save the packages installed in your system's Python environment instead of just the ones for your project. This could add extra packages you don't need and might save the wrong versions.
+
+### 2. Which file records a version range, and which record exact versions? Why does the range stop before the next major version?
+`pyproject.toml` saves the version range, while `poetry.lock` and `requirements.txt` save the exact versions. The range stops before the next major version because big updates can change how things work and break your code.
+
+### 3. You fix a small bug in `greet`. What should the new version number be, and why?
+The new version should be **0.1.1**. In version numbering, small bug fixes only increase the last number (the patch number).
